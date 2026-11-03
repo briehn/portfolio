@@ -48,7 +48,7 @@
               </p>
               <div class="hero-actions">
                 <a class="button button-primary" href="#projects"
-                  >View Project</a
+                  >View Projects</a
                 >
                 <a
                   class="button"
@@ -65,38 +65,33 @@
 
       <section id="projects" class="section">
         <div class="container">
-          <h2>Featured Project</h2>
+          <h2>Featured Projects</h2>
           <article class="card featured-project">
+            <header class="project-header">
+              <div class="project-heading">
+                <p class="project-label">Job Application Tracker</p>
+                <h3>Track My Apps</h3>
+              </div>
             <div class="project-image-wrap">
               <img
                 src="images/image.png"
-                alt="Track My Apps project preview"
+                alt="Track My Apps logo"
                 class="project-image"
+                width="254"
+                height="254"
               />
             </div>
+            </header>
             <div class="project-content">
-              <p class="project-label">Track My Apps</p>
-              <h3>Track My Apps</h3>
               <p>
-                AI-powered job application tracker for saving roles, tracking
-                statuses, managing notes, and analyzing job descriptions with
-                structured AI output.
+                A job application tracker for organizing roles, tracking
+                progress, and comparing job descriptions with your profile.
               </p>
               <p>
-                Built and deployed a full-stack job application tracker with
-                Google OAuth, user-owned job/note data, dashboard summaries,
-                archived jobs, AI job description analysis, AI profile
-                extraction, transient profile-to-job matching, CSV
-                import/export, and production AI usage limits.
-              </p>
-              <p>
-                Implemented features include Google OAuth, job creation,
-                listing, detail editing, status tracking, archived jobs,
-                archive/delete, notes, responsive UI, and Vitest coverage.
-              </p>
-              <p class="project-note">
-                Current focus: maintaining the shipped AI and data workflows
-                while keeping the tracker fast and reliable.
+                Built with Google sign-in, private job and note storage,
+                dashboard summaries, and CSV import/export. Added AI-assisted
+                job analysis and profile matching, with validated responses
+                and usage limits.
               </p>
               <ul class="tag-list">
                 <li>Next.js</li>
@@ -119,6 +114,70 @@
                   >Live Site</a
                 >
                 <a class="button" href="https://github.com/briehn/Track-My-Apps">GitHub Repo</a>
+              </div>
+            </div>
+          </article>
+          <article class="card featured-project" id="architekt">
+            <header class="project-header">
+              <div class="project-heading">
+                <p class="project-label">System Design Workbench</p>
+                <h3>Architekt</h3>
+              </div>
+            <a
+              class="project-image-wrap project-image-wrap--wordmark"
+              href="images/architekt.png"
+              target="_blank"
+              rel="noreferrer"
+              aria-label="View full-size Architekt logo"
+            >
+              <img
+                src="images/architekt.png"
+                alt="Architekt logo"
+                class="project-image"
+                width="1448"
+                height="1086"
+                loading="lazy"
+              />
+            </a>
+            </header>
+            <div class="project-content">
+              <p>
+                A system design workbench for creating architecture diagrams
+                and exploring design tradeoffs.
+              </p>
+              <p>
+                Built editable diagrams with automatic layout, undo/redo, and
+                saved design briefs. Added AI proposals that users review
+                before applying, while keeping deterministic graph checks
+                separate from AI feedback.
+              </p>
+              <p class="project-note">
+                Workbench implemented; public demo deployment validation is
+                pending. Explore the source and demo artifacts on GitHub.
+              </p>
+              <ul class="tag-list">
+                <li>Next.js</li>
+                <li>TypeScript</li>
+                <li>React</li>
+                <li>React Flow</li>
+                <li>Dagre</li>
+                <li>Tailwind CSS</li>
+                <li>OpenAI API</li>
+                <li>Redis</li>
+                <li>Vitest</li>
+                <li>Playwright</li>
+              </ul>
+              <div class="project-actions">
+                <a
+                  class="button button-primary"
+                  href="https://github.com/briehn/architekt"
+                  >GitHub Repo</a
+                >
+                <a
+                  class="button"
+                  href="https://github.com/briehn/architekt#demo-artifacts"
+                  >Demo Artifacts</a
+                >
               </div>
             </div>
           </article>
@@ -173,8 +232,8 @@
         <div class="container">
           <h2>Contact</h2>
           <p>
-            Reach me through LinkedIn or GitHub. Track My Apps is the best place
-            to review current work.
+            Reach me through LinkedIn or GitHub. Explore Track My Apps and
+            Architekt above to review my current work.
           </p>
           <div class="contact-actions">
             <a
