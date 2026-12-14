@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="preload" as="font" type="font/woff2" crossorigin href="../assets/InstrumentSerif.woff2">
+  <link rel="preload" as="font" type="font/woff2" crossorigin href="../assets/Geist.woff2">
+  <title>Track My Apps — Brian Yu — Software developer in New York</title>
+  <meta name="description" content="How Track My Apps handles job imports, application tracking and AI-assisted interview preparation in a private workspace.">
+  <link rel="canonical" href="https://brian4yu.com/track-my-apps/">
+  <link rel="icon" type="image/png" sizes="96x96" href="../assets/by.png">
+  <meta name="theme-color" content="#f8f7ef">
+  <meta property="og:site_name" content="Brian Yu">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Track My Apps — Brian Yu — Software developer in New York">
+  <meta property="og:description" content="How Track My Apps handles job imports, application tracking and AI-assisted interview preparation in a private workspace.">
+  <meta property="og:url" content="https://brian4yu.com/track-my-apps/">
+  <meta property="og:image" content="https://brian4yu.com/assets/track-my-apps-share.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Track My Apps — Full-stack job application tracker. Pixel art of New York City.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Track My Apps — Brian Yu — Software developer in New York">
+  <meta name="twitter:description" content="How Track My Apps handles job imports, application tracking and AI-assisted interview preparation in a private workspace.">
+  <meta name="twitter:image" content="https://brian4yu.com/assets/track-my-apps-share.png">
+  <meta name="twitter:image:alt" content="Track My Apps — Full-stack job application tracker. Pixel art of New York City.">
+  <link rel="stylesheet" href="../studio.css">
+  <script src="../studio.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="wrap bar" id="top">
+    <a class="brand" aria-label="Brian Yu home" href="../index.html#top"><svg class="pixel" aria-hidden="true" viewBox="0 0 18 10" shape-rendering="crispEdges" fill="currentColor"><path d="M0 0h1v1h-1zM1 0h1v1h-1zM2 0h1v1h-1zM3 0h1v1h-1zM4 0h1v1h-1zM5 0h1v1h-1zM6 0h1v1h-1zM9 0h1v1h-1zM10 0h1v1h-1zM16 0h1v1h-1zM17 0h1v1h-1zM0 1h1v1h-1zM1 1h1v1h-1zM2 1h1v1h-1zM3 1h1v1h-1zM4 1h1v1h-1zM5 1h1v1h-1zM6 1h1v1h-1zM7 1h1v1h-1zM9 1h1v1h-1zM10 1h1v1h-1zM16 1h1v1h-1zM17 1h1v1h-1zM0 2h1v1h-1zM1 2h1v1h-1zM6 2h1v1h-1zM7 2h1v1h-1zM10 2h1v1h-1zM11 2h1v1h-1zM15 2h1v1h-1zM16 2h1v1h-1zM0 3h1v1h-1zM1 3h1v1h-1zM6 3h1v1h-1zM7 3h1v1h-1zM10 3h1v1h-1zM11 3h1v1h-1zM15 3h1v1h-1zM16 3h1v1h-1zM0 4h1v1h-1zM1 4h1v1h-1zM2 4h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM5 4h1v1h-1zM6 4h1v1h-1zM11 4h1v1h-1zM12 4h1v1h-1zM14 4h1v1h-1zM15 4h1v1h-1zM0 5h1v1h-1zM1 5h1v1h-1zM2 5h1v1h-1zM3 5h1v1h-1zM4 5h1v1h-1zM5 5h1v1h-1zM6 5h1v1h-1zM7 5h1v1h-1zM11 5h1v1h-1zM12 5h1v1h-1zM13 5h1v1h-1zM14 5h1v1h-1zM15 5h1v1h-1zM0 6h1v1h-1zM1 6h1v1h-1zM6 6h1v1h-1zM7 6h1v1h-1zM12 6h1v1h-1zM13 6h1v1h-1zM14 6h1v1h-1zM0 7h1v1h-1zM1 7h1v1h-1zM6 7h1v1h-1zM7 7h1v1h-1zM12 7h1v1h-1zM13 7h1v1h-1zM14 7h1v1h-1zM0 8h1v1h-1zM1 8h1v1h-1zM2 8h1v1h-1zM3 8h1v1h-1zM4 8h1v1h-1zM5 8h1v1h-1zM6 8h1v1h-1zM7 8h1v1h-1zM12 8h1v1h-1zM13 8h1v1h-1zM14 8h1v1h-1zM0 9h1v1h-1zM1 9h1v1h-1zM2 9h1v1h-1zM3 9h1v1h-1zM4 9h1v1h-1zM5 9h1v1h-1zM6 9h1v1h-1zM12 9h1v1h-1zM13 9h1v1h-1zM14 9h1v1h-1z"/></svg></a>
+    <div class="city"><span>New York, NY</span> <time></time>
+    </div>
+    <nav aria-label="Main">
+      <a href="../index.html#work">Work</a>
+      <a href="../index.html#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+  <main class="wrap" id="main">
+    <article class="study-page track-my-apps">
+      <a class="return" href="../index.html#track-my-apps"><svg aria-hidden="true" class="icon back" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M17 10H3m6 6-6-6 6-6"/></svg> All projects</a>
+      <div class="overview">
+        <div>
+          <h1>Track My Apps</h1>
+          <p>A long list of applications makes it hard to spot the next follow-up. Track My Apps connects each saved role to a next action, from writing a note to preparing for an interview.</p>
+        </div>
+        <div class="facts">
+          <h2>My role</h2>
+          <p>Product ownership, workflow design and AI-assisted development</p>
+          <h2>Tools</h2>
+          <p>Next.js, TypeScript, PostgreSQL, Prisma, OpenAI</p>
+          <div class="actions">
+            <a class="link" href="https://trackmyapps.dev">Live app<svg aria-hidden="true" class="icon out" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M5 15 15 5 M5 5h10v10"/></svg></a>
+            <a class="link" href="https://github.com/briehn/Track-My-Apps">GitHub<svg aria-hidden="true" class="icon out" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M5 15 15 5 M5 5h10v10"/></svg></a>
+          </div>
+        </div>
+      </div>
+      <figure class="feature">
+        <button type="button" class="frame dashboard" data-zoom data-caption="Application pipeline" aria-label="Enlarge image — Application pipeline"><span class="crop">
+        <img src="../assets/dashboard-640.webp" srcset="../assets/dashboard-640.webp 640w, ../assets/dashboard-1200.webp 1200w, ../assets/dashboard-1815.webp 1815w" sizes="(max-width:1120px) 84vw, 1160px" width="1815" height="849" data-full="../assets/dashboard-1815.webp" alt="The dashboard lists upcoming work and maps applications from saved through interview and offer stages." ></span><svg aria-hidden="true" class="icon expand" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8V3h5m4 0h5v5M3 12v5h5m4 0h5v-5"/></svg></button>
+        <figcaption>Application pipeline
+        </figcaption>
+      </figure>
+      <div class="story">
+        <h2>What needs my attention today?</h2>
+        <section>
+          <div class="prose">
+            <h3>Start with the next action</h3>
+            <p>Today’s Focus brings together follow-ups, approaching deadlines, applications missing analysis and interview prep. The pipeline underneath shows how roles move through the search.</p>
+          </div>
+        </section>
+        <section>
+          <figure>
+            <button type="button" class="frame import" data-zoom data-caption="CSV validation before saving" aria-label="Enlarge image — CSV validation before saving"><span class="crop">
+            <img src="../assets/import-640.webp" srcset="../assets/import-640.webp 640w, ../assets/import-1142.webp 1142w" sizes="(max-width:1120px) 84vw, 1160px" width="1142" height="392" data-full="../assets/import-1142.webp" alt="Of four rows, one is ready, one lacks a title, one has an invalid URL and one is a likely duplicate." loading="lazy"></span><svg aria-hidden="true" class="icon expand" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8V3h5m4 0h5v5M3 12v5h5m4 0h5v-5"/></svg></button>
+            <figcaption>CSV validation before saving
+            </figcaption>
+          </figure>
+          <div class="prose">
+            <h3>Four rows in, one ready</h3>
+            <p>The preview explains why each row is accepted or skipped before it changes the tracker. For link imports, seven source-specific adapters and a generic JSON-LD parser handle batches of up to 20 URLs. On the server, access to jobs and notes is scoped to the signed-in account.</p>
+          </div>
+        </section>
+        <section>
+          <figure>
+            <button type="button" class="frame profile" data-zoom data-caption="Profile suggestions · Fictional data" aria-label="Enlarge image — Profile suggestions · Fictional data"><span class="crop">
+            <img src="../assets/profile-640.webp" srcset="../assets/profile-640.webp 640w, ../assets/profile-1200.webp 1200w, ../assets/profile-1712.webp 1712w" sizes="(max-width:1120px) 84vw, 1160px" width="1712" height="748" data-full="../assets/profile-1712.webp" alt="The profile review panel shows a fictional backend engineer’s skills and work preferences before applying suggestions." loading="lazy"></span><svg aria-hidden="true" class="icon expand" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8V3h5m4 0h5v5M3 12v5h5m4 0h5v-5"/></svg></button>
+            <figcaption>Profile suggestions · Fictional data
+            </figcaption>
+          </figure>
+          <div class="prose">
+            <h3>Who decides what to save?</h3>
+            <p>Four AI services return structured outputs for résumé extraction, job analysis, profile matching and interview prep. You review the suggested profile details before saving them.</p>
+          </div>
+        </section>
+        <section class="prose evidence">
+          <h3>Local verification</h3>
+          <div>
+            <p>339 automated tests passed locally.</p>
+            <p>The named adapters cover Greenhouse, Lever, Gem, Rippling, Dover, 4 Day Week and Work at a Startup.</p>
+          </div>
+        </section>
+        <p class="context">Track My Apps is live. Sign in with Google to access a private workspace.</p>
+      </div>
+      <a class="next-project" href="../spellwoven/index.html"><span>Next project</span><strong>Spellwoven <svg aria-hidden="true" class="icon next" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10h14m-6-6 6 6-6 6"/></svg></strong></a>
+    </article>
+  </main>
+  <footer id="contact">
+    <div class="wrap">
+      <div class="reach">
+        <div>
+          <h2>Get in touch</h2>
+          <a class="link" href="mailto:briehnyu@gmail.com">briehnyu@gmail.com<svg aria-hidden="true" class="icon out" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M5 15 15 5 M5 5h10v10"/></svg></a>
+        </div>
+        <nav aria-label="Contact">
+          <a class="link" href="https://github.com/briehn">GitHub<svg aria-hidden="true" class="icon out" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M5 15 15 5 M5 5h10v10"/></svg></a>
+          <a class="link" href="https://www.linkedin.com/in/briehnyu/">LinkedIn<svg aria-hidden="true" class="icon out" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M5 15 15 5 M5 5h10v10"/></svg></a>
+        </nav>
+      </div>
+      <div class="end"><span>© 2026 Brian Yu</span>
+        <a href="#top">Back to top <svg aria-hidden="true" class="icon top" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M10 17V3m-6 6 6-6 6 6"/></svg></a>
+      </div>
+    </div>
+  </footer>
+  <dialog aria-labelledby="preview-title">
+    <div class="preview-bar">
+      <h2 id="preview-title"></h2>
+      <button type="button" class="scale">Actual size</button>
+      <button type="button" aria-label="Close image" class="close-btn"><svg aria-hidden="true" class="icon close" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4l12 12M16 4 4 16"/></svg></button>
+    </div>
+    <div class="viewer" tabindex="0" role="region" aria-label="Image preview">
+      <img alt="">
+    </div>
+  </dialog>
+</body></html>

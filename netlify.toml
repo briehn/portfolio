@@ -1,0 +1,12 @@
+[build]
+  command = "node prepare-site.mjs"
+  publish = "dist/preview"
+
+[context.production]
+  command = "node prepare-site.mjs --production"
+  publish = "dist/production"
+
+[[headers]]
+  for = "/assets/*"
+  [headers.values]
+    Cache-Control = "public, max-age=3600"

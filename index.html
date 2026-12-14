@@ -1,281 +1,252 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Brian Yu | Software Developer</title>
-    <meta
-      name="description"
-      content="Brian Yu - Software developer focused on full-stack web apps, practical tools, and AI-ready products."
-    />
-    <link rel="shortcut icon" type="image/ico" href="/favicon.ico" />
-    <link rel="stylesheet" href="assets/css/custom.css" />
-  </head>
-  <body>
-    <header class="site-header">
-      <div class="container nav-wrap">
-        <a class="brand" href="#top">Brian Yu</a>
-        <nav class="site-nav" aria-label="Primary">
-          <a href="#projects">Projects</a>
-          <a href="#skills">Skills</a>
-          <a href="#contact">Contact</a>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="preload" as="font" type="font/woff2" crossorigin href="assets/InstrumentSerif.woff2">
+  <link rel="preload" as="font" type="font/woff2" crossorigin href="assets/Geist.woff2">
+  <title>Brian Yu — Software developer in New York</title>
+  <meta name="description" content="New York software developer working on backend systems, applied AI and interactive experiences. Explore Architekt, Track My Apps and Spellwoven.">
+  <link rel="canonical" href="https://brian4yu.com/">
+  <link rel="icon" type="image/png" sizes="96x96" href="assets/by.png">
+  <meta name="theme-color" content="#f8f7ef">
+  <meta property="og:site_name" content="Brian Yu">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Brian Yu — Software developer in New York">
+  <meta property="og:description" content="New York software developer working on backend systems, applied AI and interactive experiences. Explore Architekt, Track My Apps and Spellwoven.">
+  <meta property="og:url" content="https://brian4yu.com/">
+  <meta property="og:image" content="https://brian4yu.com/assets/index-share.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Brian Yu — Software developer in New York. Pixel art of New York City.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Brian Yu — Software developer in New York">
+  <meta name="twitter:description" content="New York software developer working on backend systems, applied AI and interactive experiences. Explore Architekt, Track My Apps and Spellwoven.">
+  <meta name="twitter:image" content="https://brian4yu.com/assets/index-share.png">
+  <meta name="twitter:image:alt" content="Brian Yu — Software developer in New York. Pixel art of New York City.">
+  <link rel="stylesheet" href="studio.css">
+  <script src="studio.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="wrap bar" id="top">
+    <a class="brand" aria-label="Brian Yu home" href="#top"><svg class="pixel" aria-hidden="true" viewBox="0 0 18 10" shape-rendering="crispEdges" fill="currentColor"><path d="M0 0h1v1h-1zM1 0h1v1h-1zM2 0h1v1h-1zM3 0h1v1h-1zM4 0h1v1h-1zM5 0h1v1h-1zM6 0h1v1h-1zM9 0h1v1h-1zM10 0h1v1h-1zM16 0h1v1h-1zM17 0h1v1h-1zM0 1h1v1h-1zM1 1h1v1h-1zM2 1h1v1h-1zM3 1h1v1h-1zM4 1h1v1h-1zM5 1h1v1h-1zM6 1h1v1h-1zM7 1h1v1h-1zM9 1h1v1h-1zM10 1h1v1h-1zM16 1h1v1h-1zM17 1h1v1h-1zM0 2h1v1h-1zM1 2h1v1h-1zM6 2h1v1h-1zM7 2h1v1h-1zM10 2h1v1h-1zM11 2h1v1h-1zM15 2h1v1h-1zM16 2h1v1h-1zM0 3h1v1h-1zM1 3h1v1h-1zM6 3h1v1h-1zM7 3h1v1h-1zM10 3h1v1h-1zM11 3h1v1h-1zM15 3h1v1h-1zM16 3h1v1h-1zM0 4h1v1h-1zM1 4h1v1h-1zM2 4h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM5 4h1v1h-1zM6 4h1v1h-1zM11 4h1v1h-1zM12 4h1v1h-1zM14 4h1v1h-1zM15 4h1v1h-1zM0 5h1v1h-1zM1 5h1v1h-1zM2 5h1v1h-1zM3 5h1v1h-1zM4 5h1v1h-1zM5 5h1v1h-1zM6 5h1v1h-1zM7 5h1v1h-1zM11 5h1v1h-1zM12 5h1v1h-1zM13 5h1v1h-1zM14 5h1v1h-1zM15 5h1v1h-1zM0 6h1v1h-1zM1 6h1v1h-1zM6 6h1v1h-1zM7 6h1v1h-1zM12 6h1v1h-1zM13 6h1v1h-1zM14 6h1v1h-1zM0 7h1v1h-1zM1 7h1v1h-1zM6 7h1v1h-1zM7 7h1v1h-1zM12 7h1v1h-1zM13 7h1v1h-1zM14 7h1v1h-1zM0 8h1v1h-1zM1 8h1v1h-1zM2 8h1v1h-1zM3 8h1v1h-1zM4 8h1v1h-1zM5 8h1v1h-1zM6 8h1v1h-1zM7 8h1v1h-1zM12 8h1v1h-1zM13 8h1v1h-1zM14 8h1v1h-1zM0 9h1v1h-1zM1 9h1v1h-1zM2 9h1v1h-1zM3 9h1v1h-1zM4 9h1v1h-1zM5 9h1v1h-1zM6 9h1v1h-1zM12 9h1v1h-1zM13 9h1v1h-1zM14 9h1v1h-1z"/></svg></a>
+    <div class="city"><span>New York, NY</span> <time></time>
+    </div>
+    <nav aria-label="Main">
+      <a href="#work">Work</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+  <main class="wrap" id="main">
+    <section class="intro" aria-labelledby="name">
+      <div class="intro-copy">
+        <h1 id="name">Brian Yu</h1>
+        <p>I’m a software developer in NYC focused on backend systems, applied&nbsp;AI and interactive experiences.</p>
+        <div class="study"><svg aria-hidden="true" class="icon cap" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M1 7 10 3l9 4-9 4z M5 9v5q5 4 10 0V9m3-1v6"/></svg><span>Incoming MSCS at Georgia Tech <span class="term">Spring 2027</span></span>
+        </div>
+        <nav aria-label="Profiles" class="profiles">
+          <a class="link" href="https://github.com/briehn">GitHub<svg aria-hidden="true" class="icon out" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M5 15 15 5 M5 5h10v10"/></svg></a>
+          <a class="link" href="https://www.linkedin.com/in/briehnyu/">LinkedIn<svg aria-hidden="true" class="icon out" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M5 15 15 5 M5 5h10v10"/></svg></a>
         </nav>
       </div>
-    </header>
-
-    <main id="top">
-      <section class="hero section">
-        <div class="container">
-          <div class="hero-grid">
-            <div class="hero-image-wrap">
-              <img
-                src="images/about.png"
-                alt="Photo of Brian Yu"
-                class="hero-image"
-              />
-            </div>
-            <div>
-              <p class="eyebrow">Software Developer</p>
-              <h1>Brian Yu</h1>
-              <p class="lead">
-                I am a software developer focused on full-stack web applications
-                and practical tools that solve concrete workflow problems.
-              </p>
-              <p class="lead">
-                My core focus areas are authentication, structured data,
-                dashboard views, responsive UI, and building product features
-                that are clear, usable, and easy to maintain.
-              </p>
-              <div class="hero-actions">
-                <a class="button button-primary" href="#projects"
-                  >View Projects</a
-                >
-                <a
-                  class="button"
-                  href="https://trackmyapps.dev"
-                  target="_blank"
-                  rel="noreferrer"
-                  >Track My Apps Live</a
-                >
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section id="projects" class="section">
-        <div class="container">
-          <h2>Featured Projects</h2>
-          <article class="card featured-project">
-            <header class="project-header">
-              <div class="project-heading">
-                <p class="project-label">Job Application Tracker</p>
-                <h3>Track My Apps</h3>
-              </div>
-            <div class="project-image-wrap">
-              <img
-                src="images/image.png"
-                alt="Track My Apps logo"
-                class="project-image"
-                width="254"
-                height="254"
-              />
-            </div>
-            </header>
-            <div class="project-content">
-              <p>
-                A job application tracker for organizing roles, tracking
-                progress, and comparing job descriptions with your profile.
-              </p>
-              <p>
-                Built with Google sign-in, private job and note storage,
-                dashboard summaries, and CSV import/export. Added AI-assisted
-                job analysis and profile matching, with validated responses
-                and usage limits.
-              </p>
-              <ul class="tag-list">
-                <li>Next.js</li>
-                <li>TypeScript</li>
-                <li>Tailwind CSS</li>
-                <li>Prisma</li>
-                <li>PostgreSQL / Neon</li>
-                <li>NextAuth</li>
-                <li>Vercel</li>
-                <li>OpenAI API</li>
-                <li>Zod</li>
-                <li>Vitest</li>
-              </ul>
-              <div class="project-actions">
-                <a
-                  class="button button-primary"
-                  href="https://trackmyapps.dev"
-                  target="_blank"
-                  rel="noreferrer"
-                  >Live Site</a
-                >
-                <a class="button" href="https://github.com/briehn/Track-My-Apps">GitHub Repo</a>
-              </div>
-            </div>
-          </article>
-          <article class="card featured-project" id="architekt">
-            <header class="project-header">
-              <div class="project-heading">
-                <p class="project-label">System Design Workbench</p>
-                <h3>Architekt</h3>
-              </div>
-            <a
-              class="project-image-wrap project-image-wrap--wordmark"
-              href="images/architekt.png"
-              target="_blank"
-              rel="noreferrer"
-              aria-label="View full-size Architekt logo"
-            >
-              <img
-                src="images/architekt.png"
-                alt="Architekt logo"
-                class="project-image"
-                width="1448"
-                height="1086"
-                loading="lazy"
-              />
-            </a>
-            </header>
-            <div class="project-content">
-              <p>
-                A system design workbench for creating architecture diagrams
-                and exploring design tradeoffs.
-              </p>
-              <p>
-                Built editable diagrams with automatic layout, undo/redo, and
-                saved design briefs. Added AI proposals that users review
-                before applying, while keeping deterministic graph checks
-                separate from AI feedback.
-              </p>
-              <p class="project-note">
-                Workbench implemented; public demo deployment validation is
-                pending. Explore the source and demo artifacts on GitHub.
-              </p>
-              <ul class="tag-list">
-                <li>Next.js</li>
-                <li>TypeScript</li>
-                <li>React</li>
-                <li>React Flow</li>
-                <li>Dagre</li>
-                <li>Tailwind CSS</li>
-                <li>OpenAI API</li>
-                <li>Redis</li>
-                <li>Vitest</li>
-                <li>Playwright</li>
-              </ul>
-              <div class="project-actions">
-                <a
-                  class="button button-primary"
-                  href="https://github.com/briehn/architekt"
-                  >GitHub Repo</a
-                >
-                <a
-                  class="button"
-                  href="https://github.com/briehn/architekt#demo-artifacts"
-                  >Demo Artifacts</a
-                >
-              </div>
-            </div>
-          </article>
-        </div>
-      </section>
-
-      <section id="skills" class="section section-muted">
-        <div class="container">
-          <h2>Skills</h2>
-          <div class="skills-grid">
-            <div class="card">
-              <h3>Frontend</h3>
-              <ul class="tag-list">
-                <li>JavaScript</li>
-                <li>TypeScript</li>
-                <li>React</li>
-                <li>Next.js</li>
-                <li>HTML</li>
-                <li>CSS</li>
-                <li>Tailwind CSS</li>
-              </ul>
-            </div>
-            <div class="card">
-              <h3>Backend</h3>
-              <ul class="tag-list">
-                <li>Node.js</li>
-                <li>Express</li>
-                <li>Ruby on Rails</li>
-                <li>Prisma</li>
-                <li>REST APIs</li>
-                <li>NextAuth</li>
-              </ul>
-            </div>
-            <div class="card">
-              <h3>Data & Deployment</h3>
-              <ul class="tag-list">
-                <li>PostgreSQL</li>
-                <li>Neon</li>
-                <li>MongoDB</li>
-                <li>Vercel</li>
-                <li>Git / GitHub</li>
-                <li>OpenAI API</li>
-                <li>Zod</li>
-                <li>Vitest</li>
-              </ul>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section id="contact" class="section section-muted">
-        <div class="container">
-          <h2>Contact</h2>
-          <p>
-            Reach me through LinkedIn or GitHub. Explore Track My Apps and
-            Architekt above to review my current work.
-          </p>
-          <div class="contact-actions">
-            <a
-              class="button button-primary"
-              href="https://www.linkedin.com/in/briehnyu/"
-              target="_blank"
-              rel="noreferrer"
-              >LinkedIn</a
-            >
-            <a
-              class="button"
-              href="https://github.com/briehn"
-              target="_blank"
-              rel="noreferrer"
-              >GitHub</a
-            >
-            <a
-              class="button"
-              href="https://trackmyapps.dev"
-              target="_blank"
-              rel="noreferrer"
-              >Track My Apps</a
-            >
-          </div>
-        </div>
-      </section>
-    </main>
-
-    <footer class="site-footer">
-      <div class="container">
-        <p>
-          &copy; 2026 Brian Yu |
-          <a
-            href="https://github.com/briehn/portfolio"
-            target="_blank"
-            rel="noreferrer"
-            >Portfolio Repo</a
-          >
-        </p>
+      <img class="sky" width="376" height="192" src="assets/new-york.png" alt="Pixel art of the New York skyline and a ferry on the East River" fetchpriority="high">
+    </section>
+    <section id="projects" aria-labelledby="work">
+      <div class="work-head">
+        <h2 id="work">Selected work</h2>
+        <nav aria-label="Projects">
+          <a href="#architekt">Architekt<svg aria-hidden="true" class="icon down" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M10 3v14m6-6-6 6-6-6"/></svg></a>
+          <a href="#track-my-apps">Track My Apps<svg aria-hidden="true" class="icon down" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M10 3v14m6-6-6 6-6-6"/></svg></a>
+          <a href="#spellwoven">Spellwoven<svg aria-hidden="true" class="icon down" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M10 3v14m6-6-6 6-6-6"/></svg></a>
+        </nav>
       </div>
-    </footer>
-
-    <script src="assets/js/main.js"></script>
-  </body>
-</html>
+      <article class="project architekt" id="architekt">
+        <div class="project-name">
+          <h3><svg class="pixel" aria-hidden="true" viewBox="0 0 14 12" shape-rendering="crispEdges" fill="currentColor"><path d="M5 0h1v1h-1zM6 0h1v1h-1zM7 0h1v1h-1zM8 0h1v1h-1zM5 1h1v1h-1zM8 1h1v1h-1zM5 2h1v1h-1zM6 2h1v1h-1zM7 2h1v1h-1zM8 2h1v1h-1zM6 3h1v1h-1zM7 3h1v1h-1zM6 4h1v1h-1zM7 4h1v1h-1zM2 5h1v1h-1zM3 5h1v1h-1zM4 5h1v1h-1zM5 5h1v1h-1zM6 5h1v1h-1zM7 5h1v1h-1zM8 5h1v1h-1zM9 5h1v1h-1zM10 5h1v1h-1zM11 5h1v1h-1zM2 6h1v1h-1zM11 6h1v1h-1zM2 7h1v1h-1zM11 7h1v1h-1zM0 8h1v1h-1zM1 8h1v1h-1zM2 8h1v1h-1zM3 8h1v1h-1zM4 8h1v1h-1zM9 8h1v1h-1zM10 8h1v1h-1zM11 8h1v1h-1zM12 8h1v1h-1zM13 8h1v1h-1zM0 9h1v1h-1zM4 9h1v1h-1zM9 9h1v1h-1zM13 9h1v1h-1zM0 10h1v1h-1zM4 10h1v1h-1zM9 10h1v1h-1zM13 10h1v1h-1zM0 11h1v1h-1zM1 11h1v1h-1zM2 11h1v1h-1zM3 11h1v1h-1zM4 11h1v1h-1zM9 11h1v1h-1zM10 11h1v1h-1zM11 11h1v1h-1zM12 11h1v1h-1zM13 11h1v1h-1z"/></svg>Architekt</h3>
+        </div>
+        <figure class="gallery" aria-label="Architekt gallery">
+          <div class="slides">
+            <div>
+              <button type="button" class="frame workbench" data-zoom data-caption="URL shortener · Click analytics" aria-label="Enlarge image — URL shortener · Click analytics"><span class="crop">
+              <img src="assets/workbench-640.webp" srcset="assets/workbench-640.webp 640w, assets/workbench-1200.webp 1200w, assets/workbench-2312.webp 2312w" sizes="(max-width:760px) 85vw, (max-width:1120px) 52vw, 660px" width="2312" height="1264" data-full="assets/workbench-2312.webp" alt="The Link Service sends click events to a queue. An Analytics Worker reads the queue and writes to a reporting database." ></span><svg aria-hidden="true" class="icon expand" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8V3h5m4 0h5v5M3 12v5h5m4 0h5v-5"/></svg></button>
+            </div>
+            <div hidden>
+              <button type="button" class="frame proposal" data-zoom data-caption="AI proposal before it’s applied" aria-label="Enlarge image — AI proposal before it’s applied"><span class="crop">
+              <img src="assets/proposal-640.webp" srcset="assets/proposal-640.webp 640w, assets/proposal-1200.webp 1200w, assets/proposal-1600.webp 1600w" sizes="(max-width:760px) 85vw, (max-width:1120px) 52vw, 660px" width="1600" height="900" data-full="assets/proposal-1600.webp" alt="A generated draft lists its assumptions beside an existing API and database diagram." loading="lazy"></span><svg aria-hidden="true" class="icon expand" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8V3h5m4 0h5v5M3 12v5h5m4 0h5v-5"/></svg></button>
+            </div>
+            <div hidden>
+              <button type="button" class="frame diagram" data-zoom data-caption="Complete diagram exported from Architekt" aria-label="Enlarge image — Complete diagram exported from Architekt"><span class="crop">
+              <img src="assets/diagram-640.webp" srcset="assets/diagram-640.webp 640w, assets/diagram-1200.webp 1200w, assets/diagram-2954.webp 2954w" sizes="(max-width:760px) 85vw, (max-width:1120px) 52vw, 660px" width="2954" height="1446" data-full="assets/diagram-2954.webp" alt="The exported graph shows eight components, including a separate click analytics boundary." loading="lazy"></span><svg aria-hidden="true" class="icon expand" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8V3h5m4 0h5v5M3 12v5h5m4 0h5v-5"/></svg></button>
+            </div>
+          </div>
+          <figcaption><span class="caption" aria-live="polite">URL shortener · Click analytics</span>
+            <span class="switch">
+            <button type="button" data-move="-1" aria-label="Previous Architekt image"><svg aria-hidden="true" class="icon back" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M17 10H3m6 6-6-6 6-6"/></svg></button><span class="count">1 / 3</span>
+            <button type="button" data-move="1" aria-label="Next Architekt image"><svg aria-hidden="true" class="icon next" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10h14m-6-6 6 6-6 6"/></svg></button></span>
+          </figcaption>
+        </figure>
+        <div class="info">
+          <p>A system design workbench that turns a voice or text prompt into an editable architecture diagram, with AI proposals and reviews.</p>
+          <details open>
+            <summary>Why queue click events?<svg aria-hidden="true" class="icon plus" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M10 3v14M3 10h14"/></svg></summary>
+            <p>In this design, a short link can open without waiting for analytics. A worker processes clicks in the background, so reports can lag behind visits.</p>
+          </details>
+          <div class="actions">
+            <a class="case-link" aria-label="Case study for Architekt" href="architekt/index.html">Case study <svg aria-hidden="true" class="icon next" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10h14m-6-6 6 6-6 6"/></svg></a>
+            <a class="link" href="https://github.com/briehn/architekt">GitHub<svg aria-hidden="true" class="icon out" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M5 15 15 5 M5 5h10v10"/></svg></a>
+          </div>
+        </div>
+      </article>
+      <article class="project track-my-apps" id="track-my-apps">
+        <div class="project-name">
+          <h3><svg class="pixel" aria-hidden="true" viewBox="0 0 14 12" shape-rendering="crispEdges" fill="currentColor"><path d="M10 0h1v1h-1zM11 0h1v1h-1zM12 0h1v1h-1zM13 0h1v1h-1zM10 1h1v1h-1zM11 1h1v1h-1zM12 1h1v1h-1zM13 1h1v1h-1zM8 2h1v1h-1zM9 2h1v1h-1zM10 2h1v1h-1zM11 2h1v1h-1zM12 2h1v1h-1zM13 2h1v1h-1zM7 3h1v1h-1zM8 3h1v1h-1zM10 3h1v1h-1zM11 3h1v1h-1zM12 3h1v1h-1zM13 3h1v1h-1zM0 4h1v1h-1zM1 4h1v1h-1zM2 4h1v1h-1zM3 4h1v1h-1zM6 4h1v1h-1zM7 4h1v1h-1zM0 5h1v1h-1zM1 5h1v1h-1zM2 5h1v1h-1zM3 5h1v1h-1zM4 5h1v1h-1zM5 5h1v1h-1zM0 6h1v1h-1zM1 6h1v1h-1zM2 6h1v1h-1zM3 6h1v1h-1zM4 6h1v1h-1zM5 6h1v1h-1zM0 7h1v1h-1zM1 7h1v1h-1zM2 7h1v1h-1zM3 7h1v1h-1zM6 7h1v1h-1zM7 7h1v1h-1zM7 8h1v1h-1zM8 8h1v1h-1zM10 8h1v1h-1zM11 8h1v1h-1zM12 8h1v1h-1zM13 8h1v1h-1zM8 9h1v1h-1zM9 9h1v1h-1zM10 9h1v1h-1zM11 9h1v1h-1zM12 9h1v1h-1zM13 9h1v1h-1zM10 10h1v1h-1zM11 10h1v1h-1zM12 10h1v1h-1zM13 10h1v1h-1zM10 11h1v1h-1zM11 11h1v1h-1zM12 11h1v1h-1zM13 11h1v1h-1z"/></svg>Track My Apps</h3>
+        </div>
+        <figure class="gallery" aria-label="Track My Apps gallery">
+          <div class="slides">
+            <div>
+              <button type="button" class="frame dashboard" data-zoom data-caption="Application pipeline" aria-label="Enlarge image — Application pipeline"><span class="crop">
+              <img src="assets/dashboard-640.webp" srcset="assets/dashboard-640.webp 640w, assets/dashboard-1200.webp 1200w, assets/dashboard-1815.webp 1815w" sizes="(max-width:760px) 138vw, (max-width:1120px) 83vw, 1070px" width="1815" height="849" data-full="assets/dashboard-1815.webp" alt="The dashboard lists upcoming work and maps applications from saved through interview and offer stages." loading="lazy"></span><svg aria-hidden="true" class="icon expand" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8V3h5m4 0h5v5M3 12v5h5m4 0h5v-5"/></svg></button>
+            </div>
+            <div hidden>
+              <button type="button" class="frame import" data-zoom data-caption="CSV validation before saving" aria-label="Enlarge image — CSV validation before saving"><span class="crop">
+              <img src="assets/import-640.webp" srcset="assets/import-640.webp 640w, assets/import-1142.webp 1142w" sizes="(max-width:760px) 85vw, (max-width:1120px) 52vw, 660px" width="1142" height="392" data-full="assets/import-1142.webp" alt="Of four rows, one is ready, one lacks a title, one has an invalid URL and one is a likely duplicate." loading="lazy"></span><svg aria-hidden="true" class="icon expand" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8V3h5m4 0h5v5M3 12v5h5m4 0h5v-5"/></svg></button>
+            </div>
+            <div hidden>
+              <button type="button" class="frame profile" data-zoom data-caption="Profile suggestions · Fictional data" aria-label="Enlarge image — Profile suggestions · Fictional data"><span class="crop">
+              <img src="assets/profile-640.webp" srcset="assets/profile-640.webp 640w, assets/profile-1200.webp 1200w, assets/profile-1712.webp 1712w" sizes="(max-width:760px) 85vw, (max-width:1120px) 52vw, 660px" width="1712" height="748" data-full="assets/profile-1712.webp" alt="The profile review panel shows a fictional backend engineer’s skills and work preferences before applying suggestions." loading="lazy"></span><svg aria-hidden="true" class="icon expand" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8V3h5m4 0h5v5M3 12v5h5m4 0h5v-5"/></svg></button>
+            </div>
+          </div>
+          <figcaption><span class="caption" aria-live="polite">Application pipeline</span>
+            <span class="switch">
+            <button type="button" data-move="-1" aria-label="Previous Track My Apps image"><svg aria-hidden="true" class="icon back" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M17 10H3m6 6-6-6 6-6"/></svg></button><span class="count">1 / 3</span>
+            <button type="button" data-move="1" aria-label="Next Track My Apps image"><svg aria-hidden="true" class="icon next" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10h14m-6-6 6 6-6 6"/></svg></button></span>
+          </figcaption>
+        </figure>
+        <div class="info">
+          <p>A live, full-stack job tracker. Import roles, plan follow-ups, and use AI to compare job descriptions with a saved profile.</p>
+          <details>
+            <summary>What happens to a bad import?<svg aria-hidden="true" class="icon plus" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M10 3v14M3 10h14"/></svg></summary>
+            <p>The CSV preview checks every row before saving. A missing title, broken URL, or likely duplicate gets its own explanation, so you can see exactly which rows will make it through.</p>
+          </details>
+          <div class="actions">
+            <a class="case-link" aria-label="Case study for Track My Apps" href="track-my-apps/index.html">Case study <svg aria-hidden="true" class="icon next" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10h14m-6-6 6 6-6 6"/></svg></a>
+            <a class="link" href="https://trackmyapps.dev">Live app<svg aria-hidden="true" class="icon out" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M5 15 15 5 M5 5h10v10"/></svg></a>
+            <a class="link" href="https://github.com/briehn/Track-My-Apps">GitHub<svg aria-hidden="true" class="icon out" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M5 15 15 5 M5 5h10v10"/></svg></a>
+          </div>
+        </div>
+      </article>
+      <article class="project spellwoven" id="spellwoven">
+        <div class="project-name">
+          <h3><svg class="pixel" aria-hidden="true" viewBox="0 0 14 12" shape-rendering="crispEdges" fill="currentColor"><path d="M6 0h1v1h-1zM12 0h1v1h-1zM5 1h1v1h-1zM6 1h1v1h-1zM7 1h1v1h-1zM11 1h1v1h-1zM12 1h1v1h-1zM13 1h1v1h-1zM5 2h1v1h-1zM6 2h1v1h-1zM7 2h1v1h-1zM12 2h1v1h-1zM4 3h1v1h-1zM5 3h1v1h-1zM7 3h1v1h-1zM8 3h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM8 4h1v1h-1zM9 4h1v1h-1zM0 5h1v1h-1zM1 5h1v1h-1zM2 5h1v1h-1zM3 5h1v1h-1zM6 5h1v1h-1zM9 5h1v1h-1zM10 5h1v1h-1zM11 5h1v1h-1zM12 5h1v1h-1zM3 6h1v1h-1zM4 6h1v1h-1zM8 6h1v1h-1zM9 6h1v1h-1zM4 7h1v1h-1zM5 7h1v1h-1zM7 7h1v1h-1zM8 7h1v1h-1zM5 8h1v1h-1zM6 8h1v1h-1zM7 8h1v1h-1zM2 9h1v1h-1zM5 9h1v1h-1zM6 9h1v1h-1zM7 9h1v1h-1zM1 10h1v1h-1zM2 10h1v1h-1zM3 10h1v1h-1zM6 10h1v1h-1zM2 11h1v1h-1z"/></svg>Spellwoven</h3>
+        </div>
+        <figure class="gallery" aria-label="Spellwoven gallery">
+          <div class="slides">
+          <div>
+          <button type="button" class="frame ember" data-zoom data-caption="Casting Ember · Development build" aria-label="Enlarge image — Casting Ember · Development build"><span class="crop">
+          <img src="assets/ember-640.webp" srcset="assets/ember-640.webp 640w, assets/ember-1280.webp 1280w" sizes="(max-width:760px) 138vw, (max-width:1120px) 83vw, 1070px" width="1280" height="720" data-full="assets/ember-1280.webp" alt="An Elementalist casts Ember at a Forest Bat during a turn-based fight." loading="lazy"></span><svg aria-hidden="true" class="icon expand" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8V3h5m4 0h5v5M3 12v5h5m4 0h5v-5"/></svg></button>
+          </div>
+          <div hidden>
+          <button type="button" class="frame permafrost" data-zoom data-caption="Greater Permafrost stroke guide" aria-label="Enlarge image — Greater Permafrost stroke guide"><span class="crop">
+          <img src="assets/permafrost-640.webp" srcset="assets/permafrost-640.webp 640w, assets/permafrost-1280.webp 1280w" sizes="(max-width:760px) 85vw, (max-width:1120px) 52vw, 660px" width="1280" height="720" data-full="assets/permafrost-1280.webp" alt="A multistroke sigil is shown over combat with a separate guide for its ordered strokes." loading="lazy"></span><svg aria-hidden="true" class="icon expand" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8V3h5m4 0h5v5M3 12v5h5m4 0h5v-5"/></svg></button>
+          </div>
+          <div hidden>
+          <button type="button" class="frame combat" data-zoom data-caption="Cooperative combat in a local development session" aria-label="Enlarge image — Cooperative combat in a local development session"><span class="crop">
+          <img src="assets/combat-640.webp" srcset="assets/combat-640.webp 640w, assets/combat-1280.webp 1280w" sizes="(max-width:760px) 138vw, (max-width:1120px) 83vw, 1070px" width="1280" height="720" data-full="assets/combat-1280.webp" alt="Two mages share a combat field against two slimes in the cooperative prototype." loading="lazy"></span><svg aria-hidden="true" class="icon expand" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8V3h5m4 0h5v5M3 12v5h5m4 0h5v-5"/></svg></button>
+          </div>
+          </div>
+<figcaption>
+          <div class="caption-block"><span class="caption" aria-live="polite">Casting Ember · Development build</span>
+<a class="credit-link" href="spellwoven/index.html#art-credits">Art credits</a>
+          </div>
+          <span class="switch">
+          <button type="button" data-move="-1" aria-label="Previous Spellwoven image"><svg aria-hidden="true" class="icon back" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M17 10H3m6 6-6-6 6-6"/></svg></button><span class="count">1 / 3</span>
+          <button type="button" data-move="1" aria-label="Next Spellwoven image"><svg aria-hidden="true" class="icon next" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10h14m-6-6 6 6-6 6"/></svg></button></span>
+          </figcaption>
+          </figure>
+        <div class="info">
+          <p>A cooperative fantasy roguelike where you draw sigils to cast spells. I design the game, document the rules and test mechanics developed with coding agents.</p>
+          <details>
+            <summary>How do you teach someone a spell?<svg aria-hidden="true" class="icon plus" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M10 3v14M3 10h14"/></svg></summary>
+            <p>The guide breaks a sigil into ordered strokes. Players can practice one movement at a time while the battle stays in view.</p>
+          </details>
+          <div class="actions">
+            <a class="case-link" aria-label="Case study for Spellwoven" href="spellwoven/index.html">Case study <svg aria-hidden="true" class="icon next" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10h14m-6-6 6 6-6 6"/></svg></a>
+          </div>
+        </div>
+      </article>
+    </section>
+    <section id="about" class="about">
+      <div class="person">
+        <img src="assets/brian-160.webp" srcset="assets/brian-160.webp 160w, assets/brian-284.webp 284w" sizes="148px"  width="148" height="148" alt="Brian Yu" loading="lazy">
+        <h2>About me</h2>
+      </div>
+      <div>
+        <p>I used to run a Minecraft server that peaked at 50 players. I also supported its 800+ member Discord community. Now I’m designing a game of my own.</p>
+        <p>I earned my computer science degree at the University at Albany. In spring 2027, I’ll start my master’s in computer science at Georgia Tech.</p>
+        <p>I’m interested in software and product engineering roles. I like figuring out what happens behind an interface, from the rules that resolve a spell to the checks that catch a faulty AI proposal.</p>
+      </div>
+    </section>
+    <section id="skills" class="kit" aria-labelledby="toolkit">
+      <h2 id="toolkit">My toolkit</h2>
+      <div>
+        <h3>Skills I use</h3>
+        <dl>
+          <div>
+            <dt>Languages</dt>
+            <dd>TypeScript, JavaScript, Python, Java, Ruby, SQL</dd>
+          </div>
+          <div>
+            <dt>Web development</dt>
+            <dd>HTML, CSS, React, Next.js, Node.js, Rails</dd>
+          </div>
+          <div>
+            <dt>AI development tools</dt>
+            <dd>Codex, Claude Code, Cursor</dd>
+          </div>
+        </dl>
+        <h3>Project technologies</h3>
+        <dl>
+          <div>
+            <dt>Databases</dt>
+            <dd>PostgreSQL with Prisma</dd>
+          </div>
+          <div>
+            <dt>Infrastructure</dt>
+            <dd>Redis for AI request limits</dd>
+          </div>
+        </dl>
+        <h3>Currently learning</h3>
+        <p>Applied AI and agent-assisted software development</p>
+      </div>
+    </section>
+  </main>
+  <footer id="contact">
+    <div class="wrap">
+      <div class="reach">
+        <div>
+          <h2>Get in touch</h2>
+          <a class="link" href="mailto:briehnyu@gmail.com">briehnyu@gmail.com<svg aria-hidden="true" class="icon out" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M5 15 15 5 M5 5h10v10"/></svg></a>
+        </div>
+        <nav aria-label="Contact">
+          <a class="link" href="https://github.com/briehn">GitHub<svg aria-hidden="true" class="icon out" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M5 15 15 5 M5 5h10v10"/></svg></a>
+          <a class="link" href="https://www.linkedin.com/in/briehnyu/">LinkedIn<svg aria-hidden="true" class="icon out" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M5 15 15 5 M5 5h10v10"/></svg></a>
+        </nav>
+      </div>
+      <div class="end"><span>© 2026 Brian Yu</span>
+        <a href="#top">Back to top <svg aria-hidden="true" class="icon top" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M10 17V3m-6 6 6-6 6 6"/></svg></a>
+      </div>
+    </div>
+  </footer>
+  <dialog aria-labelledby="preview-title">
+    <div class="preview-bar">
+      <h2 id="preview-title"></h2>
+      <button type="button" class="scale">Actual size</button>
+      <button type="button" aria-label="Close image" class="close-btn"><svg aria-hidden="true" class="icon close" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4l12 12M16 4 4 16"/></svg></button>
+    </div>
+    <div class="viewer" tabindex="0" role="region" aria-label="Image preview">
+      <img alt="">
+    </div>
+  </dialog>
+</body></html>
