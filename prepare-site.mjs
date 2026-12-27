@@ -1,5 +1,5 @@
 // Stage the public static site without copying legacy files or private review material.
-import { mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs'
+import { mkdirSync, readdirSync, readFileSync, unlinkSync, writeFileSync } from 'node:fs'
 import { dirname, join } from 'node:path'
 import { fileURLToPath } from 'node:url'
 
@@ -31,12 +31,16 @@ const files = new Set([
     sizes.map(width => 'assets/' + name + '-' + width + '.webp')),
 ])
 
-// Reject stale or unexpected files without deleting local work.
+// Netlify can reuse a previous output directory. Prune retired responsive
+// images there, but keep rejecting other unexpected files and symlinks.
 function checkOutput(folder = '') {
   for (const entry of readdirSync(join(target, folder), { withFileTypes: true })) {
     const path = folder + entry.name
     if (entry.isDirectory() && [...files].some(file => file.startsWith(path + '/'))) {
       checkOutput(path + '/')
+    } else if (process.env.NETLIFY === 'true' && entry.isFile() &&
+               !files.has(path) && /^assets\/[a-z][a-z0-9-]*-\d+\.webp$/.test(path)) {
+      unlinkSync(join(target, path))
     } else if (!entry.isFile() || !files.has(path)) {
       throw new Error('Unexpected file in deployment directory: ' + path)
     }
