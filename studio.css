@@ -80,15 +80,15 @@ details p{margin:0 6px 20px 0;font-size:16px;color:var(--body)}
 .track-my-apps .project-name,.track-my-apps .info{grid-column:1}
 .frame{display:block;width:100%;position:relative;overflow:hidden;background:var(--mat);cursor:zoom-in;border-radius:10px;isolation:isolate}
 .slides .crop{display:contents}
-.slides :is(.dashboard,.workbench) .crop{display:block}
+.slides :is(.agenda,.workbench) .crop{display:block}
 .slides .frame{aspect-ratio:1.69;display:grid;place-items:center}
 .frame img{width:100%;height:auto}
 .slides img{position:absolute;width:89%;border-radius:5px;box-shadow:0 10px 24px #172f3430,0 1px 4px #172f3421}
-.slides :is(.workbench,.dashboard) .crop{position:relative;width:89%;height:82%;overflow:hidden;border-radius:5px;box-shadow:0 12px 22px #102e2524}
+.slides :is(.workbench,.agenda) .crop{position:relative;width:89%;height:82%;overflow:hidden;border-radius:5px;box-shadow:0 12px 22px #102e2524}
 .slides .workbench img{position:static;width:100%;height:100%;object-fit:contain;border-radius:0;box-shadow:none}.slides .workbench .crop{background:#f8fafc}
 
-.slides .dashboard .crop{height:79%}
-.slides .dashboard img{width:152%;max-width:none;left:0;bottom:0;border-radius:0}
+.slides .agenda img{position:static;width:100%;height:100%;object-fit:cover;object-position:top;border-radius:0;box-shadow:none}
+.slides :is(.csv-import,.profile-review) img{height:84%;width:auto;max-width:89%;object-fit:contain}
 .slides .ember img,.slides .combat img{width:151%;left:-4.2%;top:-12%;border-radius:0}
 .slides .combat img{top:-8%}
 .slides .workbench{background-image:radial-gradient(#18352c48 .85px,transparent 1px);background-size:12px 12px}
