@@ -31,15 +31,16 @@ const files = new Set([
     sizes.map(width => 'assets/' + name + '-' + width + '.webp')),
 ])
 
-// Netlify can reuse a previous output directory. Prune retired responsive
-// images there, but keep rejecting other unexpected files and symlinks.
+// Netlify can reuse output containing its config and retired responsive images.
+// Keep rejecting other unexpected files and symlinks.
 function checkOutput(folder = '') {
   for (const entry of readdirSync(join(target, folder), { withFileTypes: true })) {
     const path = folder + entry.name
     if (entry.isDirectory() && [...files].some(file => file.startsWith(path + '/'))) {
       checkOutput(path + '/')
     } else if (process.env.NETLIFY === 'true' && entry.isFile() &&
-               !files.has(path) && /^assets\/[a-z][a-z0-9-]*-\d+\.webp$/.test(path)) {
+               !files.has(path) && (path === 'netlify.toml' ||
+                 /^assets\/[a-z][a-z0-9-]*-\d+\.webp$/.test(path))) {
       unlinkSync(join(target, path))
     } else if (!entry.isFile() || !files.has(path)) {
       throw new Error('Unexpected file in deployment directory: ' + path)
